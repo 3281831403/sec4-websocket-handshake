@@ -1,0 +1,9 @@
+[project]
+name = "wshand"
+version = "0.1.0"
+description = "WebSocket handshake parsing and origin-policy validation"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
